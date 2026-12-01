@@ -1,0 +1,13 @@
+# Private work reference files (never publish)
+AGENTS.MD
+AGENTS.md
+agent_*.md
+rule_*.md
+skill_*.md
+Facundo_Tomas_CV_QA_ESP.docx.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
